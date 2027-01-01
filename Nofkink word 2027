@@ -1,0 +1,1263 @@
+<section id="vb-nw-license" class="nw-license" data-section-name="Лицензионное соглашение Nofkink Word 2027">
+  <style>
+    .nw-license,
+    .nw-license * { box-sizing: border-box; }
+
+    .nw-license {
+      position: relative;
+      padding: 120px 20px 110px;
+      background: #f8fafc;
+      font-family: var(--t-text-font, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    /* ── Фон: сетка + сферы ── */
+    .nw-license__bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(60% 50% at 85% 5%, rgba(59, 130, 246, 0.14), transparent 70%),
+        radial-gradient(55% 45% at 10% 95%, rgba(147, 197, 253, 0.14), transparent 70%),
+        radial-gradient(40% 40% at 50% 50%, rgba(236, 72, 153, 0.05), transparent 70%),
+        linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 72px 72px, 72px 72px;
+    }
+
+    .nw-license__orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.55;
+      animation: nw-license-breathe 18s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .nw-license__orb--1 { width: 420px; height: 420px; background: #bfdbfe; top: -130px; left: -90px; }
+    .nw-license__orb--2 { width: 340px; height: 340px; background: #dbeafe; bottom: -110px; right: -70px; animation-delay: -6s; }
+    .nw-license__orb--3 { width: 260px; height: 260px; background: #e0e7ff; top: 42%; right: 10%; animation-delay: -12s; }
+
+    @keyframes nw-license-breathe {
+      0%, 100% { transform: scale(1) translate(0, 0); }
+      50%      { transform: scale(1.15) translate(30px, 30px); }
+    }
+
+    .nw-license__container {
+      position: relative;
+      z-index: 1;
+      max-width: 940px;
+      margin: 0 auto;
+    }
+
+    /* ── Шапка ── */
+    .nw-license__header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .nw-license__eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 20px 9px 14px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(59, 130, 246, 0.22);
+      border-radius: 100px;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #1d4ed8;
+      font-weight: 700;
+      font-family: var(--t-headline-font, -apple-system, BlinkMacSystemFont, sans-serif);
+      margin-bottom: 22px;
+      box-shadow:
+        0 4px 16px rgba(59, 130, 246, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+
+    .nw-license__eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow:
+        0 0 0 4px rgba(16, 185, 129, 0.18),
+        0 0 12px rgba(16, 185, 129, 0.7);
+      animation: nw-license-pulse 2.4s ease-in-out infinite;
+    }
+
+    @keyframes nw-license-pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%      { opacity: 0.6; transform: scale(0.85); }
+    }
+
+    .nw-license__title {
+      font-family: var(--t-headline-font, -apple-system, BlinkMacSystemFont, sans-serif);
+      font-size: clamp(2.2rem, 5.5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.02;
+      letter-spacing: -0.035em;
+      margin: 0 0 18px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e40af 45%, #3b82f6 75%, #60a5fa 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-wrap: balance;
+    }
+
+    .nw-license__subtitle {
+      max-width: 620px;
+      margin: 0 auto 22px;
+      font-size: clamp(1rem, 1.3vw, 1.1rem);
+      line-height: 1.65;
+      color: #64748b;
+      text-wrap: pretty;
+    }
+
+    /* ── Мета-чипы ── */
+    .nw-license__meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .nw-license__chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 100px;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(8px);
+      border: 1px solid #e6ebf5;
+      font-size: 12px;
+      font-weight: 600;
+      color: #475569;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      transition: all 0.3s ease;
+    }
+
+    .nw-license__chip:hover {
+      transform: translateY(-2px);
+      border-color: rgba(59, 130, 246, 0.35);
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.15);
+    }
+
+    .nw-license__chip svg {
+      color: #3b82f6;
+      flex-shrink: 0;
+    }
+
+    /* ── Просмотрщик ── */
+    .nw-license__viewer {
+      position: relative;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(16px);
+      border-radius: 26px;
+      box-shadow:
+        0 1px 2px rgba(15, 23, 42, 0.04),
+        0 30px 80px -30px rgba(15, 23, 42, 0.28),
+        0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+      border: 1px solid rgba(226, 232, 240, 0.7);
+      overflow: hidden;
+    }
+
+    .nw-license__viewer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 2px;
+      background: linear-gradient(135deg, #2563eb, #60a5fa, #a78bfa, #ec4899, #2563eb);
+      background-size: 300% 300%;
+      animation: nw-license-border 10s linear infinite;
+      -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      pointer-events: none;
+      opacity: 0.5;
+      z-index: 5;
+    }
+
+    @keyframes nw-license-border {
+      0%   { background-position: 0% 50%; }
+      100% { background-position: 300% 50%; }
+    }
+
+    /* ── Прогресс-бар ── */
+    .nw-license__progress {
+      position: relative;
+      height: 4px;
+      background: #eef2f7;
+      overflow: hidden;
+    }
+
+    .nw-license__progress-fill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 12.5%;
+      background: linear-gradient(90deg, #2563eb, #60a5fa, #a78bfa, #ec4899);
+      background-size: 200% 100%;
+      animation: nw-license-progress-move 3s linear infinite;
+      transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius: 0 4px 4px 0;
+    }
+
+    @keyframes nw-license-progress-move {
+      0%   { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+
+    /* ── Верхняя панель страниц ── */
+    .nw-license__topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 26px;
+      border-bottom: 1px solid #eef2f7;
+      background: rgba(248, 250, 252, 0.6);
+    }
+
+    .nw-license__page-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--t-headline-font, -apple-system, BlinkMacSystemFont, sans-serif);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #64748b;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nw-license__page-label-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 24px;
+      padding: 0 9px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0;
+      box-shadow: 0 4px 10px -3px rgba(37, 99, 235, 0.5);
+    }
+
+    .nw-license__page-label-dots {
+      display: inline-flex;
+      gap: 4px;
+    }
+
+    .nw-license__page-label-dots span {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      transition: all 0.3s ease;
+    }
+
+    .nw-license__page-label-dots span.is-active {
+      width: 18px;
+      border-radius: 3px;
+      background: linear-gradient(90deg, #2563eb, #60a5fa);
+      box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
+    }
+
+    .nw-license__topbar-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .nw-license__topbar-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: #ffffff;
+      border: 1px solid #e6ebf5;
+      color: #64748b;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      padding: 0;
+    }
+
+    .nw-license__topbar-btn:hover:not(:disabled) {
+      color: #2563eb;
+      border-color: rgba(59, 130, 246, 0.4);
+      background: #eff6ff;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px -6px rgba(37, 99, 235, 0.4);
+    }
+
+    .nw-license__topbar-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    /* ── Страницы ── */
+    .nw-license__pages {
+      position: relative;
+      min-height: 460px;
+    }
+
+    .nw-license__page {
+      display: none;
+      padding: clamp(26px, 3.5vw, 44px);
+      animation: nw-license-page-in 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .nw-license__page.is-active {
+      display: block;
+    }
+
+    @keyframes nw-license-page-in {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── Заголовок страницы ── */
+    .nw-license__page-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .nw-license__page-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 52px;
+      height: 52px;
+      padding: 0 14px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: #ffffff;
+      font-family: var(--t-headline-font, -apple-system, BlinkMacSystemFont, sans-serif);
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+      box-shadow:
+        0 10px 24px -8px rgba(37, 99, 235, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .nw-license__page-num::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, transparent 40%, rgba(255, 255, 255, 0.18) 100%);
+      pointer-events: none;
+    }
+
+    .nw-license__page-head-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .nw-license__page-kicker {
+      font-family: var(--t-headline-font, -apple-system, BlinkMacSystemFont, sans-serif);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #3b82f6;
+      margin: 0 0 6px;
+    }
+
+    .nw-license__page-title {
+      font-family: var(--t-headline-font, -apple-system, BlinkMacSystemFont, sans-serif);
+      font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: #0b1220;
+      margin: 0;
+      text-wrap: balance;
+    }
+
+    /* ── Тексты ── */
+    .nw-license__page p {
+      font-size: 14.5px;
+      line-height: 1.75;
+      color: #4b5563;
+      margin: 0 0 14px;
+      text-wrap: pretty;
+    }
+
+    .nw-license__page p:last-child {
+      margin-bottom: 0;
+    }
+
+    .nw-license__page p strong {
+      color: #1e293b;
+      font-weight: 700;
+    }
+
+    .nw-license__page p em {
+      color: #1e40af;
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    .nw-license__intro {
+      font-size: 14.5px;
+      line-height: 1.75;
+      color: #475569;
+      margin: 0 0 24px;
+      padding: 16px 20px 16px 22px;
+      background: linear-gradient(135deg, #f8fbff, #eff6ff);
+      border-left: 3px solid #3b82f6;
+      border-radius: 12px;
+      text-wrap: pretty;
+    }
+
+    .nw-license__intro strong {
+      color: #1e40af;
+      font-weight: 700;
+    }
+
+    /* ── Список ── */
+    .nw-license__list {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .nw-license__list li {
+      position: relative;
+      padding-left: 34px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #4b5563;
+      text-wrap: pretty;
+    }
+
+    .nw-license__list li::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 8px;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #eff6ff, #dbeafe);
+      border: 1.5px solid #60a5fa;
+      transition: all 0.3s ease;
+    }
+
+    .nw-license__list li::after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 13px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #2563eb;
+      transition: all 0.3s ease;
+    }
+
+    .nw-license__list li:hover::before {
+      transform: scale(1.1);
+      box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+    }
+
+    .nw-license__list--prohibit li::before {
+      background: linear-gradient(135deg, #fef2f2, #fee2e2);
+      border-color: #f87171;
+    }
+
+    .nw-license__list--prohibit li::after {
+      background: #dc2626;
+    }
+
+    .nw-license__list--prohibit li:hover::before {
+      box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.12);
+    }
+
+    /* ── Выноска ── */
+    .nw-license__callout {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(254, 243, 199, 0.65), rgba(253, 230, 138, 0.5));
+      border: 1px solid rgba(217, 119, 6, 0.22);
+      margin: 18px 0 0;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #92400e;
+      text-wrap: pretty;
+    }
+
+    .nw-license__callout::before {
+      content: "!";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #d97706;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 1px;
+      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.45);
+    }
+
+    .nw-license__callout strong {
+      color: #78350f;
+      font-weight: 700;
+    }
+
+    /* ── Зелёная карточка ── */
+    .nw-license__accept {
+      margin-top: 20px;
+      padding: 20px 22px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #166534;
+      text-wrap: pretty;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .nw-license__accept::before {
+      content: "";
+      position: absolute;
+      top: -40%;
+      right: -10%;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.15), transparent 70%);
+      pointer-events: none;
+    }
+
+    .nw-license__accept-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #10b981;
+      color: #ffffff;
+      flex-shrink: 0;
+      margin-top: 1px;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45);
+      animation: nw-license-check 2.5s ease-in-out infinite;
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes nw-license-check {
+      0%, 100% { transform: scale(1); box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); }
+      50%      { transform: scale(1.08); box-shadow: 0 6px 18px rgba(16, 185, 129, 0.65); }
+    }
+
+    .nw-license__accept strong {
+      color: #14532d;
+      font-weight: 700;
+    }
+
+    .nw-license__accept > div:last-child {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── Контакт ── */
+    .nw-license__contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      padding: 18px 20px;
+      margin-top: 20px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #f8fbff, #eff6ff);
+      border: 1px solid rgba(59, 130, 246, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .nw-license__contact:hover {
+      border-color: rgba(59, 130, 246, 0.4);
+      box-shadow: 0 12px 30px -14px rgba(37, 99, 235, 0.35);
+    }
+
+    .nw-license__contact-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: #ffffff;
+      flex-shrink: 0;
+      box-shadow:
+        0 8px 20px -6px rgba(37, 99, 235, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+
+    .nw-license__contact-text {
+      flex: 1;
+      min-width: 220px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #475569;
+    }
+
+    .nw-license__contact-text strong {
+      display: block;
+      color: #0b1220;
+      font-weight: 700;
+      margin-bottom: 3px;
+      font-family: var(--t-headline-font, -apple-system, BlinkMacSystemFont, sans-serif);
+      font-size: 14.5px;
+    }
+
+    .nw-license__contact-email {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: 7px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      color: #1e40af;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      margin-top: 4px;
+    }
+
+    .nw-license__contact-email:hover {
+      border-color: #93c5fd;
+      background: #eff6ff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px -4px rgba(37, 99, 235, 0.35);
+    }
+
+    /* ── Нижняя навигация ── */
+    .nw-license__navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 26px;
+      border-top: 1px solid #eef2f7;
+      background: rgba(248, 250, 252, 0.6);
+    }
+
+    .nw-license__nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 11px 20px;
+      border-radius: 11px;
+      background: #ffffff;
+      border: 1px solid #e6ebf5;
+      color: #475569;
+      font-family: var(--t-headline-font, -apple-system, BlinkMacSystemFont, sans-serif);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .nw-license__nav-btn:hover:not(:disabled) {
+      color: #2563eb;
+      border-color: rgba(59, 130, 246, 0.4);
+      background: #eff6ff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px -8px rgba(37, 99, 235, 0.4);
+    }
+
+    .nw-license__nav-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .nw-license__nav-btn--primary {
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow:
+        0 10px 24px -8px rgba(37, 99, 235, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+
+    .nw-license__nav-btn--primary:hover:not(:disabled) {
+      color: #ffffff;
+      border-color: transparent;
+      background: linear-gradient(135deg, #1e40af, #2563eb);
+      transform: translateY(-2px);
+      box-shadow:
+        0 14px 30px -8px rgba(37, 99, 235, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+
+    .nw-license__nav-btn svg {
+      transition: transform 0.25s ease;
+    }
+
+    .nw-license__nav-btn:hover:not(:disabled) svg.nw-license__nav-arrow-left {
+      transform: translateX(-3px);
+    }
+
+    .nw-license__nav-btn:hover:not(:disabled) svg.nw-license__nav-arrow-right {
+      transform: translateX(3px);
+    }
+
+    .nw-license__nav-dots {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .nw-license__nav-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .nw-license__nav-dot:hover {
+      background: #93c5fd;
+      transform: scale(1.2);
+    }
+
+    .nw-license__nav-dot.is-active {
+      width: 24px;
+      border-radius: 4px;
+      background: linear-gradient(90deg, #2563eb, #60a5fa);
+      box-shadow: 0 0 10px rgba(37, 99, 235, 0.55);
+    }
+
+    /* ── Адаптив ── */
+    @media (max-width: 720px) {
+      .nw-license__topbar { padding: 14px 16px; }
+      .nw-license__navbar { padding: 14px 16px; }
+      .nw-license__nav-btn { padding: 10px 14px; font-size: 12px; }
+      .nw-license__nav-dots { display: none; }
+      .nw-license__page-label-dots { display: none; }
+    }
+
+    @media (max-width: 640px) {
+      .nw-license { padding: 72px 16px 64px; }
+      .nw-license__viewer { border-radius: 20px; }
+      .nw-license__page { padding: 22px 18px; }
+      .nw-license__page-head { gap: 12px; margin-bottom: 16px; }
+      .nw-license__page-num { min-width: 44px; height: 44px; font-size: 15px; border-radius: 12px; }
+      .nw-license__page-title { font-size: 1.2rem; }
+      .nw-license__page p,
+      .nw-license__list li { font-size: 13.5px; }
+      .nw-license__page { min-height: 380px; }
+      .nw-license__chip { font-size: 11.5px; padding: 6px 12px; }
+      .nw-license__contact { padding: 14px 16px; }
+      .nw-license__accept { padding: 16px 18px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .nw-license__orb,
+      .nw-license__eyebrow::before,
+      .nw-license__viewer::before,
+      .nw-license__progress-fill,
+      .nw-license__accept-icon { animation: none; }
+      .nw-license * { transition: none !important; }
+      .nw-license__page { animation: none; }
+    }
+  </style>
+
+  <div class="nw-license__bg" aria-hidden="true">
+    <div class="nw-license__orb nw-license__orb--1"></div>
+    <div class="nw-license__orb nw-license__orb--2"></div>
+    <div class="nw-license__orb nw-license__orb--3"></div>
+  </div>
+
+  <div class="nw-license__container">
+    <div class="nw-license__header">
+      <span class="nw-license__eyebrow">Правовая информация</span>
+      <h2 class="nw-license__title">Лицензионное соглашение</h2>
+      <p class="nw-license__subtitle">
+        Условия использования программного обеспечения <strong>Nofkink Word 2027</strong>.
+        Пожалуйста, внимательно ознакомьтесь с документом перед установкой и использованием продукта.
+      </p>
+
+      <div class="nw-license__meta">
+        <span class="nw-license__chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16v16H4z"/>
+            <path d="M8 9h8"/>
+            <path d="M8 13h6"/>
+          </svg>
+          Редакция 1.0
+        </span>
+        <span class="nw-license__chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 2"/>
+          </svg>
+          Вступило в силу: 28.12.2026
+        </span>
+        <span class="nw-license__chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 0 1 15-6.7L21 8"/>
+            <path d="M21 3v5h-5"/>
+            <path d="M21 12a9 9 0 0 1-15 6.7L3 16"/>
+            <path d="M3 21v-5h5"/>
+          </svg>
+          Обновлено: 01 января 2027 года
+        </span>
+        <span class="nw-license__chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6z"/>
+          </svg>
+          Nofkink Word 2027
+        </span>
+      </div>
+    </div>
+
+    <div class="nw-license__viewer" role="region" aria-label="Документ лицензионного соглашения">
+      <div class="nw-license__progress">
+        <div class="nw-license__progress-fill" id="nw-lic-progress"></div>
+      </div>
+
+      <div class="nw-license__topbar">
+        <div class="nw-license__page-label">
+          <span class="nw-license__page-label-badge" id="nw-lic-current">1</span>
+          <span>из 8</span>
+          <span class="nw-license__page-label-dots" id="nw-lic-dots-top">
+            <span class="is-active"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </div>
+        <div class="nw-license__topbar-actions">
+          <button class="nw-license__topbar-btn" id="nw-lic-prev-top" aria-label="Предыдущая страница">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6"/>
+            </svg>
+          </button>
+          <button class="nw-license__topbar-btn" id="nw-lic-next-top" aria-label="Следующая страница">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="nw-license__pages">
+        <!-- Страница 1 -->
+        <div class="nw-license__page is-active" data-page="1">
+          <div class="nw-license__page-head">
+            <span class="nw-license__page-num">01</span>
+            <div class="nw-license__page-head-text">
+              <p class="nw-license__page-kicker">Введение</p>
+              <h3 class="nw-license__page-title">Общие положения</h3>
+            </div>
+          </div>
+          <p class="nw-license__intro">
+            <strong>Настоящее Лицензионное соглашение</strong> (далее — «Соглашение») является юридически обязывающим
+            документом между вами (далее — «Пользователь») и правообладателем программного обеспечения
+            <strong>Nofkink Word 2027</strong> (далее — «Правообладатель»). Устанавливая, копируя или иным образом
+            используя программное обеспечение, вы подтверждаете, что прочитали, поняли и согласны соблюдать
+            все условия настоящего Соглашения.
+          </p>
+          <p>
+            Программное обеспечение <strong>Nofkink Word 2027</strong> (далее — «Продукт») предоставляется
+            Пользователю на условиях простой (неисключительной) лицензии. Соглашение вступает в силу
+            с момента начала использования Продукта и действует до момента его прекращения в соответствии
+            с разделом «Срок действия и расторжение».
+          </p>
+          <p>
+            Если вы не согласны с условиями Соглашения, вы обязаны прекратить использование Продукта
+            и удалить все его копии с устройств, находящихся в вашем распоряжении.
+          </p>
+          <div class="nw-license__callout">
+            <div>
+              <strong>Важно:</strong> использование Продукта означает автоматическое принятие всех условий
+              настоящего Соглашения в полном объёме. Если вы не согласны с каким-либо из пунктов,
+              дальнейшее использование Продукта не допускается.
+            </div>
+          </div>
+        </div>
+
+        <!-- Страница 2 -->
+        <div class="nw-license__page" data-page="2">
+          <div class="nw-license__page-head">
+            <span class="nw-license__page-num">02</span>
+            <div class="nw-license__page-head-text">
+              <p class="nw-license__page-kicker">Условия</p>
+              <h3 class="nw-license__page-title">Предмет соглашения</h3>
+            </div>
+          </div>
+          <p>
+            Правообладатель предоставляет Пользователю право использовать Продукт исключительно в целях,
+            не противоречащих законодательству и настоящему Соглашению, следующими способами:
+          </p>
+          <ul class="nw-license__list">
+            <li>установка и запуск Продукта на устройствах под управлением Windows 10 / Windows 11;</li>
+            <li>личное или профессиональное использование Продукта в объёме, предусмотренном функциональностью;</li>
+            <li>создание резервной копии Продукта для восстановления в случае сбоя;</li>
+            <li>получение обновлений и технической поддержки в рамках действующей редакции;</li>
+            <li>использование встроенных инструментов форматирования, работы со шрифтами и эмодзи.</li>
+          </ul>
+          <p style="margin-top:16px;">
+            Продукт распространяется в электронном виде через официальные каналы Правообладателя.
+            Использование сторонних источников загрузки не гарантирует безопасность и актуальность версии.
+          </p>
+        </div>
+
+        <!-- Страница 3 -->
+        <div class="nw-license__page" data-page="3">
+          <div class="nw-license__page-head">
+            <span class="nw-license__page-num">03</span>
+            <div class="nw-license__page-head-text">
+              <p class="nw-license__page-kicker">Права и обязанности</p>
+              <h3 class="nw-license__page-title">Пользователь имеет право</h3>
+            </div>
+          </div>
+          <p>
+            В рамках настоящего Соглашения Пользователю предоставляются следующие права:
+          </p>
+          <ul class="nw-license__list">
+            <li>использовать Продукт в соответствии с его функциональным назначением;</li>
+            <li>получать обновления и техническую поддержку в рамках действующей редакции;</li>
+            <li>обращаться к Правообладателю с предложениями и сообщениями об ошибках;</li>
+            <li>знакомиться с актуальной редакцией Соглашения в любое время;</li>
+            <li>прекратить использование Продукта в любой момент без объяснения причин.</li>
+          </ul>
+          <div class="nw-license__callout">
+            <div>
+              <strong>Совет:</strong> для получения своевременной поддержки и уведомлений об обновлениях
+              используйте официальные каналы связи с Правообладателем.
+            </div>
+          </div>
+        </div>
+
+        <!-- Страница 4 -->
+        <div class="nw-license__page" data-page="4">
+          <div class="nw-license__page-head">
+            <span class="nw-license__page-num">04</span>
+            <div class="nw-license__page-head-text">
+              <p class="nw-license__page-kicker">Обязанности</p>
+              <h3 class="nw-license__page-title">Пользователь обязуется</h3>
+            </div>
+          </div>
+          <p>
+            При использовании Продукта Пользователь принимает на себя следующие обязательства:
+          </p>
+          <ul class="nw-license__list">
+            <li>не нарушать условия настоящего Соглашения и действующее законодательство;</li>
+            <li>не использовать Продукт для создания вредоносного или противоправного контента;</li>
+            <li>самостоятельно обеспечивать сохранность своих данных и резервных копий;</li>
+            <li>не передавать доступ к Продукту третьим лицам в нарушение раздела «Ограничения»;</li>
+            <li>незамедлительно сообщать Правообладателю об обнаруженных уязвимостях и ошибках.</li>
+          </ul>
+          <div class="nw-license__callout">
+            <div>
+              <strong>Обратите внимание:</strong> ответственность за сохранность рабочих документов
+              и резервных копий лежит на Пользователе. Рекомендуется настроить автоматическое
+              резервное копирование важных файлов.
+            </div>
+          </div>
+        </div>
+
+        <!-- Страница 5 -->
+        <div class="nw-license__page" data-page="5">
+          <div class="nw-license__page-head">
+            <span class="nw-license__page-num">05</span>
+            <div class="nw-license__page-head-text">
+              <p class="nw-license__page-kicker">Запреты</p>
+              <h3 class="nw-license__page-title">Ограничения</h3>
+            </div>
+          </div>
+          <p>Пользователю <strong>запрещается</strong>:</p>
+          <ul class="nw-license__list nw-license__list--prohibit">
+            <li>декомпилировать, дизассемблировать, модифицировать или иным образом изменять Продукт;</li>
+            <li>распространять, продавать, сдавать в аренду или передавать Продукт третьим лицам без согласия Правообладателя;</li>
+            <li>удалять или скрывать уведомления об авторских правах и иные правовые обозначения;</li>
+            <li>использовать Продукт в целях, нарушающих законодательство или права третьих лиц;</li>
+            <li>создавать производные продукты на основе кода, дизайна или документации Продукта;</li>
+            <li>обходить технические средства защиты, встроенные в Продукт.</li>
+          </ul>
+          <div class="nw-license__callout">
+            <div>
+              <strong>Нарушение ограничений</strong> влечёт за собой прекращение действия Соглашения
+              и может повлечь юридическую ответственность в соответствии с действующим законодательством.
+            </div>
+          </div>
+        </div>
+
+        <!-- Страница 6 -->
+        <div class="nw-license__page" data-page="6">
+          <div class="nw-license__page-head">
+            <span class="nw-license__page-num">06</span>
+            <div class="nw-license__page-head-text">
+              <p class="nw-license__page-kicker">Права</p>
+              <h3 class="nw-license__page-title">Интеллектуальная собственность</h3>
+            </div>
+          </div>
+          <p>
+            Продукт, включая его код, дизайн, графические элементы, документацию и товарные знаки,
+            является объектом интеллектуальной собственности и охраняется законодательством об авторском праве.
+          </p>
+          <p>
+            Все права, не предоставленные Пользователю прямо в настоящем Соглашении, сохраняются
+            за Правообладателем. Использование Продукта не передаёт Пользователю каких-либо прав
+            на интеллектуальную собственность, кроме прямо указанных в настоящем документе.
+          </p>
+          <ul class="nw-license__list">
+            <li>исходный код, алгоритмы и структура Продукта являются собственностью Правообладателя;</li>
+            <li>дизайн, иконки, графика и шрифты охраняются авторским правом;</li>
+            <li>название «Nofkink Word» и логотип являются товарными знаками Правообладателя;</li>
+            <li>документация и справочные материалы защищены авторским правом.</li>
+          </ul>
+        </div>
+
+        <!-- Страница 7 -->
+        <div class="nw-license__page" data-page="7">
+          <div class="nw-license__page-head">
+            <span class="nw-license__page-num">07</span>
+            <div class="nw-license__page-head-text">
+              <p class="nw-license__page-kicker">Ответственность</p>
+              <h3 class="nw-license__page-title">Гарантии и ответственность</h3>
+            </div>
+          </div>
+          <p>
+            Продукт предоставляется на условиях <strong>«как есть»</strong> (as is). Правообладатель
+            не гарантирует, что Продукт будет работать бесперебойно и без ошибок, а также не несёт
+            ответственности за возможную потерю данных или иные убытки, возникшие в результате использования
+            или невозможности использования Продукта.
+          </p>
+          <p>
+            В максимальной степени, допускаемой действующим законодательством, Правообладатель
+            отказывается от любых гарантий, явных или подразумеваемых, включая гарантии
+            товарной пригодности и соответствия конкретным целям.
+          </p>
+          <div class="nw-license__callout">
+            <div>
+              <strong>Обратите внимание:</strong> рекомендуется регулярно создавать резервные копии
+              важных документов. Правообладатель не компенсирует утрату данных, возникшую в результате
+              сбоев оборудования, операционной системы или самого Продукта.
+            </div>
+          </div>
+        </div>
+
+        <!-- Страница 8 -->
+        <div class="nw-license__page" data-page="8">
+          <div class="nw-license__page-head">
+            <span class="nw-license__page-num">08</span>
+            <div class="nw-license__page-head-text">
+              <p class="nw-license__page-kicker">Финал</p>
+              <h3 class="nw-license__page-title">Срок действия и заключительные положения</h3>
+            </div>
+          </div>
+          <p>
+            Соглашение действует в течение всего срока использования Продукта. Пользователь может
+            прекратить действие Соглашения в любой момент, удалив Продукт и все его копии.
+            Правообладатель вправе приостановить или прекратить действие Соглашения в случае
+            нарушения Пользователем его условий.
+          </p>
+          <p>
+            Настоящее Соглашение может быть изменено Правообладателем в одностороннем порядке.
+            Актуальная редакция всегда доступна на данной странице. Продолжение использования Продукта
+            после внесения изменений означает согласие Пользователя с новой редакцией.
+          </p>
+          <p>
+            Если какое-либо положение Соглашения будет признано недействительным, это не влечёт
+            недействительности остальных положений. Соглашение регулируется законодательством
+            страны, в которой зарегистрирован Правообладатель.
+          </p>
+
+          <div class="nw-license__contact">
+            <div class="nw-license__contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 6L2 7"/>
+              </svg>
+            </div>
+            <div class="nw-license__contact-text">
+              <strong>Вопросы по лицензионному соглашению</strong>
+              Свяжитесь с Правообладателем по электронной почте:
+              <a class="nw-license__contact-email" href="mailto:Nofkink@outlook.com">Nofkink@outlook.com</a>
+            </div>
+          </div>
+
+          <div class="nw-license__accept">
+            <div class="nw-license__accept-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Принятие условий.</strong> Устанавливая, копируя или используя Nofkink Word 2027,
+              вы подтверждаете, что ознакомились с настоящим Соглашением и принимаете его условия в полном объёме.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nw-license__navbar">
+        <button class="nw-license__nav-btn" id="nw-lic-prev" disabled>
+          <svg class="nw-license__nav-arrow-left" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m15 18-6-6 6-6"/>
+          </svg>
+          Назад
+        </button>
+
+        <div class="nw-license__nav-dots" id="nw-lic-dots">
+          <button class="nw-license__nav-dot is-active" data-go="1" aria-label="Страница 1"></button>
+          <button class="nw-license__nav-dot" data-go="2" aria-label="Страница 2"></button>
+          <button class="nw-license__nav-dot" data-go="3" aria-label="Страница 3"></button>
+          <button class="nw-license__nav-dot" data-go="4" aria-label="Страница 4"></button>
+          <button class="nw-license__nav-dot" data-go="5" aria-label="Страница 5"></button>
+          <button class="nw-license__nav-dot" data-go="6" aria-label="Страница 6"></button>
+          <button class="nw-license__nav-dot" data-go="7" aria-label="Страница 7"></button>
+          <button class="nw-license__nav-dot" data-go="8" aria-label="Страница 8"></button>
+        </div>
+
+        <button class="nw-license__nav-btn nw-license__nav-btn--primary" id="nw-lic-next">
+          Далее
+          <svg class="nw-license__nav-arrow-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById('vb-nw-license');
+      if (!root) return;
+
+      var pages = Array.prototype.slice.call(root.querySelectorAll('.nw-license__page'));
+      var total = pages.length;
+      var current = 1;
+
+      var prevBtn = root.querySelector('#nw-lic-prev');
+      var nextBtn = root.querySelector('#nw-lic-next');
+      var prevTop = root.querySelector('#nw-lic-prev-top');
+      var nextTop = root.querySelector('#nw-lic-next-top');
+      var progress = root.querySelector('#nw-lic-progress');
+      var currentLabel = root.querySelector('#nw-lic-current');
+      var dotsBottom = Array.prototype.slice.call(root.querySelectorAll('#nw-lic-dots .nw-license__nav-dot'));
+      var dotsTop = Array.prototype.slice.call(root.querySelectorAll('#nw-lic-dots-top span'));
+
+      function render() {
+        pages.forEach(function (p, idx) {
+          p.classList.toggle('is-active', idx + 1 === current);
+        });
+
+        if (currentLabel) currentLabel.textContent = String(current);
+        if (progress) progress.style.width = (current / total * 100) + '%';
+
+        dotsBottom.forEach(function (d, idx) {
+          d.classList.toggle('is-active', idx + 1 === current);
+        });
+        dotsTop.forEach(function (d, idx) {
+          d.classList.toggle('is-active', idx + 1 === current);
+        });
+
+        var isFirst = current === 1;
+        var isLast = current === total;
+
+        if (prevBtn) prevBtn.disabled = isFirst;
+        if (nextBtn) nextBtn.disabled = isLast;
+        if (prevTop) prevTop.disabled = isFirst;
+        if (nextTop) nextTop.disabled = isLast;
+      }
+
+      function goTo(n) {
+        if (n < 1) n = 1;
+        if (n > total) n = total;
+        if (n === current) return;
+        current = n;
+        render();
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', function () { goTo(current - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { goTo(current + 1); });
+      if (prevTop) prevTop.addEventListener('click', function () { goTo(current - 1); });
+      if (nextTop) nextTop.addEventListener('click', function () { goTo(current + 1); });
+
+      dotsBottom.forEach(function (d) {
+        d.addEventListener('click', function () {
+          goTo(parseInt(d.getAttribute('data-go'), 10));
+        });
+      });
+
+      /* Клавиатура */
+      root.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') goTo(current - 1);
+        if (e.key === 'ArrowRight') goTo(current + 1);
+      });
+
+      /* Свайпы на мобильных */
+      var touchStartX = 0;
+      var viewer = root.querySelector('.nw-license__viewer');
+      if (viewer) {
+        viewer.addEventListener('touchstart', function (e) {
+          touchStartX = e.changedTouches[0].clientX;
+        }, { passive: true });
+        viewer.addEventListener('touchend', function (e) {
+          var diff = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(diff) > 60) {
+            if (diff > 0) goTo(current - 1);
+            else goTo(current + 1);
+          }
+        }, { passive: true });
+      }
+
+      render();
+    })();
+  </script>
+</section>
